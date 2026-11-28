@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>STUDIO NOIR — We Design What's Next</title>
+  <meta name="description" content="Studio Noir is a brutalist creative agency crafting digital experiences that challenge conventions.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- CUSTOM CURSOR -->
+<div id="cursor" class="cursor-dot"></div>
+<div id="cursor-follower" class="cursor-follower"></div>
+
+<!-- GRAIN OVERLAY -->
+<div class="grain-overlay" aria-hidden="true"></div>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <a href="#" class="nav-wordmark">STUDIO NOIR</a>
+  <ul class="nav-links">
+    <li><a href="#work">Work</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#process">Process</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="nav-cta">View Our Work</button>
+  <button class="nav-hamburger" aria-label="Toggle menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE MENU OVERLAY -->
+<div class="nav-menu" role="dialog" aria-modal="true" aria-label="Navigation menu">
+  <nav class="nav-menu-links">
+    <a href="#work">Work</a>
+    <a href="#services">Services</a>
+    <a href="#process">Process</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="nav-menu-footer">
+    <span class="nav-menu-tagline">We Design What's Next</span>
+  </div>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <span class="hero-eyebrow">EST. 2012 — CREATIVE STUDIO — LONDON</span>
+  <div class="hero-headline" aria-label="Design Without Limits">
+    <div class="hero-line" data-indent="0vw">DESIGN</div>
+    <div class="hero-line" data-indent="6vw">WITHOUT</div>
+    <div class="hero-line" data-indent="12vw">LIMITS.</div>
+  </div>
+  <div class="hero-image-block">
+    <img
+      src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1600&q=80"
+      alt="Creative studio workspace"
+      width="800" height="1000"
+      loading="lazy"
+      onerror="this.style.display='none';this.parentElement.style.background='#111'">
+  </div>
+  <div class="hero-content">
+    <p class="hero-subtext">We craft digital experiences that challenge conventions and redefine what's possible for the world's most ambitious brands.</p>
+    <div class="hero-ctas">
+      <button class="cta-volt">View Our Work</button>
+      <button class="cta-outline">Start a Project</button>
+    </div>
+  </div>
+  <div class="hero-scroll-hint" aria-hidden="true">
+    <i data-lucide="arrow-down"></i>
+    <span>SCROLL TO EXPLORE</span>
+  </div>
+  <div class="hero-ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>BRANDING —&nbsp;</span>
+      <span>WEB DESIGN —&nbsp;</span>
+      <span>MOTION —&nbsp;</span>
+      <span>CREATIVE DEV —&nbsp;</span>
+      <span>ART DIRECTION —&nbsp;</span>
+      <span>UI/UX —&nbsp;</span>
+      <span>STRATEGY —&nbsp;</span>
+      <span>IDENTITY —&nbsp;</span>
+      <span>BRANDING —&nbsp;</span>
+      <span>WEB DESIGN —&nbsp;</span>
+      <span>MOTION —&nbsp;</span>
+      <span>CREATIVE DEV —&nbsp;</span>
+      <span>ART DIRECTION —&nbsp;</span>
+      <span>UI/UX —&nbsp;</span>
+      <span>STRATEGY —&nbsp;</span>
+      <span>IDENTITY —&nbsp;</span>
+    </div>
+  </div>
+</section>
+
+<!-- SELECTED WORK -->
+<section id="work">
+  <div class="work-header">
+    <span class="section-num">01</span>
+    <h2>SELECTED<br>WORK</h2>
+  </div>
+  <div class="work-grid">
+
+    <article class="work-item work-item--large" data-index="01">
+      <div class="work-item-img">
+        <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=1600&q=80"
+             alt="Nexus Rebrand project" width="900" height="600" loading="lazy"
+             onerror="this.style.display='none';this.parentElement.style.background='#1a1a1a'">
+      </div>
+      <div class="work-item-info">
+        <span class="work-num">01</span>
+        <h3>Nexus Rebrand</h3>
+        <span class="work-tags">Brand Identity / Strategy</span>
+        <span class="work-year">2024</span>
+      </div>
+      <div class="work-cursor-label"><span>VIEW</span></div>
+    </article>
+
+    <article class="work-item work-item--offset" data-index="02">
+      <div class="work-item-img">
+        <img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?w=1600&q=80"
+             alt="Orbit Platform project" width="900" height="600" loading="lazy"
+             onerror="this.style.display='none';this.parentElement.style.background='#1a1a1a'">
+      </div>
+      <div class="work-item-info">
+        <span class="work-num">02</span>
+        <h3>Orbit Platform</h3>
+        <span class="work-tags">Web Design / Development</span>
+        <span class="work-year">2024</span>
+      </div>
+      <div class="work-cursor-label"><span>VIEW</span></div>
+    </article>
+
+    <article class="work-item work-item--small" data-index="03">
+      <div class="work-item-img">
+        <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=1600&q=80"
+             alt="Flux Motion project" width="900" height="600" loading="lazy"
+             onerror="this.style.display='none';this.parentElement.style.background='#1a1a1a'">
+      </div>
+      <div class="work-item-info">
+        <span class="work-num">03</span>
+        <h3>Flux Motion</h3>
+        <span class="work-tags">Motion / Creative Dev</span>
+        <span class="work-year">2023</span>
+      </div>
+      <div class="work-cursor-label"><span>VIEW</span></div>
+    </article>
+
+    <article class="work-item work-item--wide" data-index="04">
+      <div class="work-item-img">
+        <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?w=1600&q=80"
+             alt="Prism Identity project" width="900" height="600" loading="lazy"
+             onerror="this.style.display='none';this.parentElement.style.background='#1a1a1a'">
+      </div>
+      <div class="work-item-info">
+        <span class="work-num">04</span>
+        <h3>Prism Identity</h3>
+        <span class="work-tags">Art Direction / UI Design</span>
+        <span class="work-year">2023</span>
+      </div>
+      <div class="work-cursor-label"><span>VIEW</span></div>
+    </article>
+
+  </div>
+</section>
+
+<!-- CASE STUDY CINEMATIC SEQUENCE -->
+<section id="case-study" aria-label="Case study process visualization">
+  <div class="case-study-pin">
+
+    <!-- STAGE 1: WIREFRAME -->
+    <div class="cs-stage" data-stage="wireframe">
+      <svg id="wireframe-svg" viewBox="0 0 700 480" xmlns="http://www.w3.org/2000/svg"
+           width="700" height="480" role="img" aria-label="Website wireframe diagram">
+        <!-- Nav bar outline -->
+        <rect class="cs-line" x="1" y="1" width="698" height="46" stroke="#CCFF00" fill="none" stroke-width="1.5"/>
+        <!-- Logo area in nav -->
+        <rect class="cs-line" x="20" y="12" width="80" height="22" stroke="#CCFF00" fill="none" stroke-width="1.5"/>
+        <!-- Nav links -->
+        <line class="cs-line" x1="400" y1="24" x2="440" y2="24" stroke="#CCFF00" stroke-width="1.5"/>
+        <line class="cs-line" x1="455" y1="24" x2="495" y2="24" stroke="#CCFF00" stroke-width="1.5"/>
+        <line class="cs-line" x1="510" y1="24" x2="550" y2="24" stroke="#CCFF00" stroke-width="1.5"/>
+        <line class="cs-line" x1="565" y1="24" x2="605" y2="24" stroke="#CCFF00" stroke-width="1.5"/>
+        <!-- Nav CTA -->
+        <rect class="cs-line" x="620" y="10" width="60" height="26" stroke="#CCFF00" fill="none" stroke-width="1.5"/>
+        <!-- Hero section -->
+        <rect class="cs-line" x="1" y="47" width="698" height="210" stroke="#CCFF00" fill="none" stroke-width="1.5"/>
+        <!-- Hero headline lines (large text) -->
+        <line class="cs-line" x1="20" y1="90" x2="380" y2="90" stroke="#CCFF00" stroke-width="3"/>
+        <line class="cs-line" x1="40" y1="118" x2="340" y2="118" stroke="#CCFF00" stroke-width="3"/>
+        <line class="cs-line" x1="60" y1="146" x2="260" y2="146" stroke="#CCFF00" stroke-width="3"/>
+        <!-- Hero sub text -->
+        <line class="cs-line" x1="20" y1="170" x2="300" y2="170" stroke="#CCFF00" stroke-width="1"/>
+        <line class="cs-line" x1="20" y1="184" x2="260" y2="184" stroke="#CCFF00" stroke-width="1"/>
+        <!-- Hero CTA buttons -->
+        <rect class="cs-line" x="20" y="200" width="110" height="32" stroke="#CCFF00" fill="none" stroke-width="1.5"/>
+        <rect class="cs-line" x="140" y="200" width="110" height="32" stroke="#CCFF00" fill="none" stroke-width="1.5"/>
+        <!-- Hero image placeholder (right side) -->
+        <rect class="cs-line" x="440" y="58" width="240" height="190" stroke="#CCFF00" fill="none" stroke-width="1.5"/>
+        <line class="cs-line" x1="440" y1="58" x2="680" y2="248" stroke="#CCFF00" stroke-width="1"/>
+        <line class="cs-line" x1="680" y1="58" x2="440" y2="248" stroke="#CCFF00" stroke-width="1"/>
+        <!-- Services row -->
+        <rect class="cs-line" x="1" y="258" width="698" height="8" stroke="#CCFF00" fill="none" stroke-width="1"/>
+        <line class="cs-line" x1="1" y1="290" x2="699" y2="290" stroke="#CCFF00" stroke-width="1"/>
+        <line class="cs-line" x1="20" y1="274" x2="120" y2="274" stroke="#CCFF00" stroke-width="1.5"/>
+        <line class="cs-line" x1="200" y1="274" x2="400" y2="274" stroke="#CCFF00" stroke-width="1.5"/>
+        <line class="cs-line" x1="1" y1="314" x2="699" y2="314" stroke="#CCFF00" stroke-width="1"/>
+        <line class="cs-line" x1="20" y1="302" x2="120" y2="302" stroke="#CCFF00" stroke-width="1.5"/>
+        <line class="cs-line" x1="200" y1="302" x2="380" y2="302" stroke="#CCFF00" stroke-width="1.5"/>
+        <line class="cs-line" x1="1" y1="338" x2="699" y2="338" stroke="#CCFF00" stroke-width="1"/>
+        <line class="cs-line" x1="20" y1="326" x2="120" y2="326" stroke="#CCFF00" stroke-width="1.5"/>
+        <line class="cs-line" x1="200" y1="326" x2="420" y2="326" stroke="#CCFF00" stroke-width="1.5"/>
+        <!-- 3-col content area -->
+        <rect class="cs-line" x="1" y="348" width="224" height="90" stroke="#CCFF00" fill="none" stroke-width="1.5"/>
+        <rect class="cs-line" x="238" y="348" width="224" height="90" stroke="#CCFF00" fill="none" stroke-width="1.5"/>
+        <rect class="cs-line" x="475" y="348" width="224" height="90" stroke="#CCFF00" fill="none" stroke-width="1.5"/>
+        <line class="cs-line" x1="16" y1="372" x2="140" y2="372" stroke="#CCFF00" stroke-width="1.5"/>
+        <line class="cs-line" x1="16" y1="388" x2="180" y2="388" stroke="#CCFF00" stroke-width="1"/>
+        <line class="cs-line" x1="16" y1="402" x2="160" y2="402" stroke="#CCFF00" stroke-width="1"/>
+        <line class="cs-line" x1="254" y1="372" x2="378" y2="372" stroke="#CCFF00" stroke-width="1.5"/>
+        <line class="cs-line" x1="254" y1="388" x2="414" y2="388" stroke="#CCFF00" stroke-width="1"/>
+        <line class="cs-line" x1="254" y1="402" x2="394" y2="402" stroke="#CCFF00" stroke-width="1"/>
+        <line class="cs-line" x1="491" y1="372" x2="615" y2="372" stroke="#CCFF00" stroke-width="1.5"/>
+        <line class="cs-line" x1="491" y1="388" x2="651" y2="388" stroke="#CCFF00" stroke-width="1"/>
+        <line class="cs-line" x1="491" y1="402" x2="631" y2="402" stroke="#CCFF00" stroke-width="1"/>
+        <!-- Footer -->
+        <rect class="cs-line" x="1" y="445" width="698" height="34" stroke="#CCFF00" fill="none" stroke-width="1.5"/>
+        <line class="cs-line" x1="20" y1="462" x2="150" y2="462" stroke="#CCFF00" stroke-width="1.5"/>
+        <line class="cs-line" x1="560" y1="462" x2="680" y2="462" stroke="#CCFF00" stroke-width="1"/>
+      </svg>
+    </div>
+
+    <!-- STAGE 2: DESIGN -->
+    <div class="cs-stage" data-stage="design">
+      <div class="cs-design-focal">
+        <div class="cs-block--nav">
+          <span class="cs-nav-logo">SN</span>
+          <div class="cs-nav-links">
+            <span></span><span></span><span></span>
+          </div>
+          <div class="cs-nav-btn"></div>
+        </div>
+        <div class="cs-block--hero">
+          <div class="cs-hero-inner">
+            <span class="cs-hero-text">DESIGN</span>
+            <span class="cs-hero-text cs-hero-text--indent">WITHOUT</span>
+            <span class="cs-hero-text cs-hero-text--indent2">LIMITS.</span>
+          </div>
+        </div>
+        <div class="cs-block--content">
+          <div class="cs-content-line"></div>
+          <div class="cs-content-line cs-content-line--short"></div>
+          <div class="cs-content-line cs-content-line--xshort"></div>
+          <div class="cs-content-btn"></div>
+        </div>
+        <div class="cs-block--accent">
+          <span class="cs-accent-label">STUDIO<br>NOIR</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- STAGE 3: LIVE SITE -->
+    <div class="cs-stage" data-stage="live">
+      <div class="cs-browser-frame">
+        <div class="cs-browser-bar">
+          <span class="cs-dot cs-dot--red"></span>
+          <span class="cs-dot cs-dot--yellow"></span>
+          <span class="cs-dot cs-dot--green"></span>
+          <div class="cs-browser-url-wrap">
+            <span class="cs-browser-url">studioclient.com</span>
+          </div>
+        </div>
+        <div class="cs-browser-screen">
+          <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=1600&q=80"
+               alt="Live website preview" width="1200" height="800" loading="lazy"
+               onerror="this.style.display='none';this.parentElement.style.background='#1a1a1a'">
+        </div>
+      </div>
+    </div>
+
+    <!-- HUD overlays -->
+    <div class="cs-hud">
+      <div class="cs-label">WIREFRAME</div>
+      <div class="cs-counter">01 / 03</div>
+    </div>
+    <div class="cs-progress-bar" role="progressbar" aria-valuenow="33" aria-valuemin="0" aria-valuemax="100">
+      <div class="cs-progress-fill"></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="work-header">
+    <span class="section-num">02</span>
+    <h2>SERVICES</h2>
+  </div>
+  <div class="services-list">
+
+    <div class="service-item">
+      <span class="srv-num">01</span>
+      <span class="srv-name">Brand Identity</span>
+      <p class="srv-desc">We build visual identities that communicate authority, emotion, and longevity across every touchpoint and medium.</p>
+      <span class="srv-arrow"><i data-lucide="arrow-right"></i></span>
+    </div>
+
+    <div class="service-item">
+      <span class="srv-num">02</span>
+      <span class="srv-name">Web Design</span>
+      <p class="srv-desc">Interfaces that challenge convention — built for humans, optimized for performance, designed to convert and inspire.</p>
+      <span class="srv-arrow"><i data-lucide="arrow-right"></i></span>
+    </div>
+
+    <div class="service-item">
+      <span class="srv-num">03</span>
+      <span class="srv-name">Motion &amp; Animation</span>
+      <p class="srv-desc">Purposeful movement that guides attention and tells stories without words. Every frame, every transition has intent.</p>
+      <span class="srv-arrow"><i data-lucide="arrow-right"></i></span>
+    </div>
+
+    <div class="service-item">
+      <span class="srv-num">04</span>
+      <span class="srv-name">Creative Development</span>
+      <p class="srv-desc">Where design meets engineering: custom WebGL interactions, generative systems, and experiences beyond the browser.</p>
+      <span class="srv-arrow"><i data-lucide="arrow-right"></i></span>
+    </div>
+
+    <div class="service-item">
+      <span class="srv-num">05</span>
+      <span class="srv-name">Art Direction</span>
+      <p class="srv-desc">Visual strategy for campaigns, editorial shoots, and digital content that stops the scroll stone dead.</p>
+      <span class="srv-arrow"><i data-lucide="arrow-right"></i></span>
+    </div>
+
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process">
+  <div class="work-header">
+    <span class="section-num">03</span>
+    <h2>PROCESS</h2>
+  </div>
+  <div class="process-layout">
+    <div class="process-sticky-col" aria-hidden="true">
+      <div class="process-line-container">
+        <div class="process-line-fill"></div>
+      </div>
+    </div>
+    <div class="process-steps-col">
+
+      <div class="process-step">
+        <span class="step-num">01</span>
+        <h3 class="step-title">Discover</h3>
+        <p class="step-desc">We immerse ourselves in your world — auditing competitors, interviewing stakeholders, and mapping every touchpoint to surface the real creative opportunity hiding beneath the brief.</p>
+      </div>
+
+      <div class="process-step">
+        <span class="step-num">02</span>
+        <h3 class="step-title">Define</h3>
+        <p class="step-desc">Strategy becomes the foundation. We define positioning, visual voice, information architecture, and the narrative that will drive every creative decision from this point forward.</p>
+      </div>
+
+      <div class="process-step">
+        <span class="step-num">03</span>
+        <h3 class="step-title">Design</h3>
+        <p class="step-desc">From concept to high-fidelity. We explore bold directions, prototype critical interactions, and iterate without mercy until every pixel earns its place on the canvas.</p>
+      </div>
+
+      <div class="process-step">
+        <span class="step-num">04</span>
+        <h3 class="step-title">Develop</h3>
+        <p class="step-desc">Code that performs as beautifully as it looks. Semantic HTML, optimized assets, smooth animations, and bulletproof cross-browser compatibility at every viewport.</p>
+      </div>
+
+      <div class="process-step">
+        <span class="step-num">05</span>
+        <h3 class="step-title">Deliver</h3>
+        <p class="step-desc">Launch is not the end — it's the beginning. We hand off with thorough documentation, analytics integration, and ongoing partnership to ensure long-term success.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="about-section">
+  <div class="about-header">
+    <span class="section-num">04</span>
+    <h2>ABOUT</h2>
+  </div>
+  <div class="about-layout">
+    <div class="about-text-col">
+      <p class="about-statement" aria-label="We are a collective of obsessive designers, engineers, and strategists. We don't do mediocre. We don't do templates. We build the future, one pixel at a time.">
+        <span class="word">We</span>&nbsp;<span class="word">are</span>&nbsp;<span class="word">a</span>&nbsp;<span class="word">collective</span>&nbsp;<span class="word">of</span>&nbsp;<span class="word">obsessive</span>&nbsp;<span class="word">designers,</span>&nbsp;<span class="word">engineers,</span>&nbsp;<span class="word">and</span>&nbsp;<span class="word">strategists.</span>&nbsp;<span class="word">We</span>&nbsp;<span class="word">don't</span>&nbsp;<span class="word">do</span>&nbsp;<span class="word">mediocre.</span>&nbsp;<span class="word">We</span>&nbsp;<span class="word">don't</span>&nbsp;<span class="word">do</span>&nbsp;<span class="word">templates.</span>&nbsp;<span class="word">We</span>&nbsp;<span class="word">build</span>&nbsp;<span class="word">the</span>&nbsp;<span class="word">future,</span>&nbsp;<span class="word">one</span>&nbsp;<span class="word">pixel</span>&nbsp;<span class="word">at</span>&nbsp;<span class="word">a</span>&nbsp;<span class="word">time.</span>
+      </p>
+      <div class="about-stats">
+        <div class="stat-item">
+          <div class="stat-value-wrap">
+            <span class="stat-number" data-count="12">0</span><span class="stat-suffix">+</span>
+          </div>
+          <span class="stat-label">Years</span>
+        </div>
+        <div class="stat-item">
+          <div class="stat-value-wrap">
+            <span class="stat-number" data-count="140">0</span><span class="stat-suffix">+</span>
+          </div>
+          <span class="stat-label">Projects</span>
+        </div>
+        <div class="stat-item">
+          <div class="stat-value-wrap">
+            <span class="stat-number" data-count="28">0</span>
+          </div>
+          <span class="stat-label">Awards</span>
+        </div>
+      </div>
+    </div>
+    <div class="about-visual-col">
+      <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=1600&q=80"
+             alt="Studio interior" width="800" height="600" loading="lazy"
+             onerror="this.style.display='none';this.parentElement.style.background='#c5c0bb'">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CLIENTS MARQUEE -->
+<section id="clients" aria-label="Client roster">
+  <p class="clients-label">CLIENT ROSTER</p>
+  <div class="marquee-wrapper">
+    <div class="marquee-row marquee-row--forward">
+      <div class="marquee-track" aria-hidden="true">
+        <span class="marquee-item">Foresight</span>
+        <span class="marquee-item">Luminary Co.</span>
+        <span class="marquee-item">Vanta Group</span>
+        <span class="marquee-item">Helix</span>
+        <span class="marquee-item">Meridian</span>
+        <span class="marquee-item">Opus Studio</span>
+        <span class="marquee-item">Crest</span>
+        <span class="marquee-item">Parallax</span>
+        <span class="marquee-item">Foresight</span>
+        <span class="marquee-item">Luminary Co.</span>
+        <span class="marquee-item">Vanta Group</span>
+        <span class="marquee-item">Helix</span>
+        <span class="marquee-item">Meridian</span>
+        <span class="marquee-item">Opus Studio</span>
+        <span class="marquee-item">Crest</span>
+        <span class="marquee-item">Parallax</span>
+      </div>
+    </div>
+    <div class="marquee-row marquee-row--reverse">
+      <div class="marquee-track" aria-hidden="true">
+        <span class="marquee-item">Nexus</span>
+        <span class="marquee-item">Drift Labs</span>
+        <span class="marquee-item">Versa</span>
+        <span class="marquee-item">Kinetic</span>
+        <span class="marquee-item">Opal</span>
+        <span class="marquee-item">Arc Studio</span>
+        <span class="marquee-item">Flux</span>
+        <span class="marquee-item">Strata</span>
+        <span class="marquee-item">Nexus</span>
+        <span class="marquee-item">Drift Labs</span>
+        <span class="marquee-item">Versa</span>
+        <span class="marquee-item">Kinetic</span>
+        <span class="marquee-item">Opal</span>
+        <span class="marquee-item">Arc Studio</span>
+        <span class="marquee-item">Flux</span>
+        <span class="marquee-item">Strata</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section id="contact" aria-label="Contact section">
+  <div class="cta-headline" aria-label="Let's Create Something Extraordinary">
+    <div class="hero-line" data-indent="0vw">LET'S CREATE</div>
+    <div class="hero-line" data-indent="8vw">SOMETHING</div>
+    <div class="hero-line" data-indent="4vw">EXTRAORDINARY.</div>
+  </div>
+  <div class="cta-magnetic-wrapper">
+    <button class="cta-magnetic" data-magnetic>Start a Project</button>
+  </div>
+  <p class="cta-email">or email us at <a href="mailto:hello@studionoir.com">hello@studionoir.com</a></p>
+</section>
+
+<!-- FOOTER -->
+<footer id="footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <p class="footer-wordmark">STUDIO<br>NOIR</p>
+      <p class="footer-tagline">We Design What's Next</p>
+    </div>
+    <nav class="footer-nav" aria-label="Footer navigation">
+      <ul>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="footer-right">
+      <address class="footer-contact">
+        28 Foundry Lane<br>
+        London EC1V 9BR<br>
+        <a href="tel:+442079460958">+44 20 7946 0958</a><br>
+        <a href="mailto:hello@studionoir.com">hello@studionoir.com</a>
+      </address>
+      <div class="footer-social">
+        <a href="#" aria-label="GitHub"><i data-lucide="github"></i></a>
+        <a href="#" aria-label="Twitter / X"><i data-lucide="twitter"></i></a>
+        <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+        <a href="#" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-copyright">© 2024 Studio Noir. All rights reserved.</span>
+    <span class="footer-credit">Crafted with obsession.</span>
+  </div>
+</footer>
+
+<!-- SCRIPTS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/split-type@0.3.4/umd/index.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
